@@ -1,0 +1,74 @@
+:root {
+    --brand-color: #7b112c;
+    --bg-color: #f2eeec;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Lucida Console", "Courier New", monospace;
+    background-color: var(--bg-color);
+    background-image: url('../images/texture-bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--brand-color);
+    overflow-x: hidden;
+}
+::-webkit-scrollbar {
+    display: none;
+}
+body {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* --- RIGHT SIDE NAVIGATION --- */
+/* --- RIGHT SIDE NAVIGATION --- */
+.side-nav {
+    position: fixed;
+    top: 40px;
+    right: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; 
+    z-index: 1000;
+}
+
+.nav-logo-img {
+    width: 80px; /* The master width */
+    height: auto;
+    margin-bottom: 0; 
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-decoration: none;
+    width: 80px; /* Locks the invisible box to match the logo perfectly */
+}
+
+.nav-icon {
+    width: 35px; 
+    height: auto;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: black;
+    border-radius: 50%;
+    opacity: 0; 
+    
+    /* FORCES the dot to float and never push the icon */
+    position: absolute !important; 
+    left: 5px; /* Pins the dot nicely to the left edge of the invisible box */
+    top: 50%;
+    transform: translateY(-50%); 
+}
+
+.nav-item.active .dot {
+    opacity: 1; 
+}

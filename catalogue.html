@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coswr. | Catalogue</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific styles for the Catalogue Page */
+        .catalogue-container {
+            /* Adds space on the left, and leaves room for the right nav */
+            padding: 40px 100px 40px 40px; 
+            max-width: 1200px;
+        }
+
+        .category-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--brand-color);
+            margin-bottom: 40px;
+            /* Creates the underline effect from your mockup */
+            border-bottom: 3px solid var(--brand-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .product-grid {
+            display: grid;
+            /* Creates 2 equal columns */
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px; 
+        }
+
+        .product-card {
+            display: block;
+            background-color: #fff; /* White placeholder background */
+            aspect-ratio: 4 / 5; /* Keeps the photos consistently rectangular */
+            overflow: hidden;
+            text-decoration: none;
+            /* Smooth lift effect when hovering over the product */
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(123, 17, 44, 0.1);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures your photos fill the box without stretching */
+        }
+        
+        /* Updates for the Image Logo */
+        .nav-logo-img {
+            width: 80px; /* Adjust this to fit your PNG perfectly */
+            height: auto;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Right Side Navigation -->
+    <nav class="side-nav">
+        <!-- Replaced text with your Logo PNG -->
+         <a href="index.html">
+            <img src="images/logo.png" alt="coswr." class="nav-logo-img">
+        </a>
+        
+        <!-- Jacket Icon (Catalogue) - ACTIVE -->
+        <a href="catalogue.html" class="nav-item active"> <!-- Added 'active' class here -->
+            <span class="dot"></span>
+            <img src="images/jacket-icon.png" alt="Catalogue" class="nav-icon">
+        </a>
+        
+        <!-- User Icon (About/Support) -->
+        <a href="about.html" class="nav-item">
+            <span class="dot"></span>
+            <img src="images/user-icon.png" alt="About Us" class="nav-icon">
+        </a>
+    </nav>
+
+    <!-- Main Catalogue Content -->
+    <div class="catalogue-container">
+        
+        <h1 class="category-title">coswr. Classic Series</h1>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <a href="product1.html" class="product-card">
+                <img src="images/product1.jpg" alt="Classic Series Jacket 1" class="product-image">
+            </a>
+
+            <!-- Product 2 -->
+            <a href="product2.html" class="product-card">
+                <img src="images/product2.jpg" alt="Classic Series Jacket 2" class="product-image">
+            </a>
+
+            <!-- Product 3 -->
+            <a href="product3.html" class="product-card">
+                <img src="images/product3.jpg" alt="Classic Series Jacket 3" class="product-image">
+            </a>
+
+            <!-- Product 4 -->
+            <a href="product4.html" class="product-card">
+                <img src="images/product4.jpg" alt="Classic Series Jacket 4" class="product-image">
+            </a>
+            
+            <!-- You can keep copying and pasting the <a> block above to add more rows -->
+        </div>
+
+    </div>
+
+</body>
+</html>

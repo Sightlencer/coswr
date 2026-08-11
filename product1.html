@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coswr. | Classic Series</title>
+    <!-- Links to your main CSS file for the background, hiding the scrollbar, and navigation -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        /* --- SPECIFIC PRODUCT PAGE STYLES --- */
+        .product-page-container {
+            /* Leaves room on the right for the fixed navigation */
+            padding: 40px 140px 60px 60px; 
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* The underlined header */
+        .category-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--brand-color);
+            margin-bottom: 40px;
+            border-bottom: 3px solid var(--brand-color);
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        /* The 2-column layout */
+        .product-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Two equal halves */
+            gap: 60px; /* Space between the photo and the details */
+        }
+
+        /* Left Side: Main Photo */
+        .main-photo {
+            width: 100%;
+            aspect-ratio: 4 / 5; /* Keeps the rectangle shape consistent */
+            object-fit: cover;
+            background-color: #fff; /* White fallback */
+            box-shadow: 0 10px 20px rgba(123, 17, 44, 0.05); /* Subtle premium shadow */
+        }
+
+        /* Right Side: Details Container */
+        .details-section {
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Splits the text and the Shopee button */
+        .top-details-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+
+        /* Typography for the specs */
+        .product-specs {
+            font-size: 20px;
+            font-weight: bold;
+            line-height: 1.6;
+            color: var(--brand-color);
+            margin: 0;
+        }
+
+        /* Shopee Buy Button Block */
+        .buy-button-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--brand-color);
+            font-weight: bold;
+            font-size: 22px;
+            transition: transform 0.2s ease;
+        }
+
+        .buy-button-container:hover {
+            transform: scale(1.05); /* Slight pop effect when hovering over the button */
+        }
+
+        .buy-icon {
+            width: 60px;
+            height: auto;
+        }
+
+        /* Bottom Size Chart */
+        .size-chart {
+            width: 100%;
+            height: auto;
+            background-color: #fff;
+            margin-top: 10px;
+            box-shadow: 0 10px 20px rgba(123, 17, 44, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Right Side Navigation -->
+    <nav class="side-nav">
+        <!-- Logo Link to Home -->
+        <a href="index.html">
+            <img src="images/logo.png" alt="coswr." class="nav-logo-img">
+        </a>
+        
+        <!-- Jacket Icon (Catalogue) - KEPT ACTIVE -->
+        <a href="catalogue.html" class="nav-item active"> 
+            <span class="dot"></span>
+            <img src="images/jacket-icon.png" alt="Catalogue" class="nav-icon">
+        </a>
+        
+        <!-- User Icon (About/Support) -->
+        <a href="about.html" class="nav-item">
+            <span class="dot"></span>
+            <img src="images/user-icon.png" alt="About Us" class="nav-icon">
+        </a>
+    </nav>
+
+    <!-- Main Product Content -->
+    <div class="product-page-container">
+        
+        <!-- Top Header -->
+        <h1 class="category-title">coswr. Classic Series</h1>
+
+        <div class="product-layout">
+            
+            <!-- LEFT COLUMN: Main Product Photo -->
+            <div>
+                <img src="images/product1.jpg" alt="Classic Series Purple" class="main-photo">
+            </div>
+
+            <!-- RIGHT COLUMN: Details & Buying Info -->
+            <div class="details-section">
+                
+                <div class="top-details-row">
+                    <!-- Text Specs -->
+                    <div class="product-specs">
+                        Classic Series<br>
+                        Color: Purple<br>
+                        Material: Nylon<br>
+                        asdasdsad<br>
+                        asdassddasasdadadad
+                    </div>
+                    
+                    <!-- Shopee Link Button -->
+                    <a href="YOUR_SHOPEE_ITEM_LINK_HERE" target="_blank" rel="noopener noreferrer" class="buy-button-container">
+                        Buy Here
+                        <img src="images/shopee-icon.png" alt="Buy on Shopee" class="buy-icon">
+                    </a>
+                </div>
+
+                <!-- Size Chart Image -->
+                <img src="images/size-chart.jpg" alt="Size Chart" class="size-chart">
+                
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>

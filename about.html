@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coswr. | About & Support</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific styles for the About/Support Page */
+        .about-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            /* Extra padding on the right so text doesn't overlap the navigation menu */
+            padding: 20px 120px 20px 20px; 
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .main-logo-img {
+            width: 250px; /* Adjust this to scale your main central logo */
+            height: auto;
+            margin-bottom: 30px;
+        }
+
+        .about-text {
+            font-size: 18px;
+            line-height: 1.5;
+            font-weight: bold;
+            color: var(--brand-color);
+            margin-bottom: 40px;
+            max-width: 650px;
+        }
+
+        .support-contact {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            font-size: 20px;
+            color: var(--brand-color);
+            margin-bottom: 30px;
+        }
+
+        .contact-icon {
+            width: 30px;
+            height: auto;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .social-icon {
+            width: 60px; /* Size for Shopee and IG icons */
+            height: auto;
+            transition: transform 0.2s ease;
+        }
+
+        /* Small hover effect to make the icons feel interactive */
+        .social-icon:hover {
+            transform: scale(1.1);
+        }
+        
+        /* Updates for the Image Logo in Navigation */
+        .nav-logo-img {
+            width: 80px; 
+            height: auto;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Right Side Navigation -->
+    <nav class="side-nav">
+        <!-- Replaced text with your Logo PNG -->
+        <a href="index.html">
+            <img src="images/logo.png" alt="coswr." class="nav-logo-img">
+        </a>
+        
+        <!-- Jacket Icon (Catalogue) -->
+        <a href="catalogue.html" class="nav-item"> 
+            <span class="dot"></span>
+            <img src="images/jacket-icon.png" alt="Catalogue" class="nav-icon">
+        </a>
+        
+        <!-- User Icon (About/Support) - ACTIVE -->
+        <a href="about.html" class="nav-item active"> <!-- Active dot moved here -->
+            <span class="dot"></span>
+            <img src="images/user-icon.png" alt="About Us" class="nav-icon">
+        </a>
+    </nav>
+
+    <!-- Main About Content -->
+    <div class="about-container">
+        
+        <!-- Central Logo -->
+        <img src="images/logo.png" alt="coswr." class="main-logo-img">
+
+        <!-- Brand Description -->
+        <p class="about-text">
+            coswr adalah sebuah brand pakaian olahraga yang di design inovatif dan fungsional, meskipun terlihat cukup simple namun coswr menawarkan keunggulan pada model pakaiannya yang multifungsional dan fleksible.
+        </p>
+
+        <!-- Email Support -->
+        <div class="support-contact">
+            <img src="images/mail-icon.png" alt="Email" class="contact-icon">
+            <span>mycoswr@gmail.com</span>
+        </div>
+
+        <!-- Social Media / Shopping Links -->
+        <div class="social-links">
+            <a href="YOUR_SHOPEE_LINK_HERE" target="_blank" rel="noopener noreferrer">
+                <img src="images/shopee-icon.png" alt="Shopee Store" class="social-icon">
+            </a>
+            <a href="https://www.instagram.com/my.coswr?igsh=bjB4bWV0aXl3aTA1" target="_blank" rel="noopener noreferrer">
+                <img src="images/ig-icon.png" alt="Instagram Profile" class="social-icon">
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
